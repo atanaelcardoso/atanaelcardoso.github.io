@@ -93,7 +93,7 @@
             submitButton.disabled = true;
 
             try {
-                const response = await fetch("https://formsubmit.co/ajax/atanaelcardoso3@gmail.com", {
+                const response = await fetch("https://formsubmit.co/ajax/contato@atanaelcardoso.com.br", {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json",
@@ -121,7 +121,7 @@
                 console.error(contactMessages.consoleError, error);
                 status.className = "contact-status is-error";
                 const reason = error instanceof Error ? error.message : contactMessages.unexpected;
-                status.textContent = `${contactMessages.failure}: ${reason} ${contactMessages.activationHint} atanaelcardoso3@gmail.com.`;
+                status.textContent = `${contactMessages.failure}: ${reason} ${contactMessages.activationHint} contato@atanaelcardoso.com.br.`;
             } finally {
                 submitButton.disabled = false;
             }

@@ -1,9 +1,9 @@
 [site_title]
-other = "Atanael Cardoso | Desenvolvedor Full Stack e Backend"
+other = "Atanael Cardoso | Desenvolvedor Full Stack"
 [meta_description]
-other = "Portfólio de Atanael Cardoso, desenvolvedor full stack e backend. Projetos em JavaScript, TypeScript, Python, React e Node.js, com links para contato."
+other = "Portfólio de Atanael Cardoso, desenvolvedor Full Stack. Conheça projetos pessoais e experiência profissional em aplicações web, React, Next.js, TypeScript e APIs."
 [og_description]
-other = "Portfólio e projetos de Atanael Cardoso em JavaScript, TypeScript, Python, React e Node.js. Confira os projetos e entre em contato."
+other = "Projetos pessoais e experiência profissional de Atanael Cardoso em desenvolvimento web Full Stack, com React, Next.js, TypeScript e APIs."
 [skip_to_content]
 other = "Pular para o conteúdo"
 [nav_label]
@@ -14,16 +14,18 @@ other = "Início"
 other = "Sobre mim"
 [nav_skills]
 other = "Habilidades"
+[nav_experience]
+other = "Experiência"
 [nav_projects]
 other = "Projetos"
 [nav_contact]
 other = "Contato"
+[email_link_label]
+other = "Enviar e-mail para Atanael Cardoso"
 [menu_open]
 other = "Abrir menu"
 [menu_close]
 other = "Fechar menu"
-[email_link_label]
-other = "Enviar e-mail para Atanael Cardoso"
 [switch_language]
 other = "Mudar para inglês"
 [theme_switch_to_light]
@@ -31,7 +33,7 @@ other = "Ativar modo claro"
 [theme_switch_to_dark]
 other = "Ativar modo escuro"
 [hero_role]
-other = "Desenvolvedor de Software Júnior"
+other = "Desenvolvedor Full Stack Júnior"
 [typing_phrase_one]
 other = "Interfaces, APIs e automações"
 [typing_phrase_two]
@@ -95,13 +97,17 @@ other = "AWS · prática local"
 [learning_note]
 other = "Em desenvolvimento: Java e Spring Boot."
 [projects_eyebrow]
-other = "03 / Projetos selecionados"
+other = "04 / Projetos pessoais"
 [projects_title_first]
 other = "Ideias que viraram"
 [projects_title_second]
 other = "código e aprendizado."
 [projects_intro]
-other = "Projetos de estudo e desafios técnicos com foco em desenvolvimento web, APIs e organização de software."
+other = "Projetos pessoais de estudo e desafios técnicos com foco em desenvolvimento web, APIs e organização de software."
+[experience_eyebrow]
+other = "03 / Experiência profissional"
+[experience_title]
+other = "Experiência profissional"
 [projects_show_more]
 other = "Ver mais projetos"
 [projects_show_less]
@@ -120,8 +126,12 @@ other = "Aplicação web"
 other = "Projeto de estudo"
 [project_type_challenge]
 other = "Desafio técnico"
+[project_type_professional]
+other = "Experiência profissional"
 [cinescope_description]
 other = "Catálogo em português para descobrir filmes, pesquisar títulos e organizar favoritos e filmes assistidos."
+[cinescope_screenshot_alt]
+other = "Tela real do catálogo CineScope com filmes populares."
 [cinescope_feature_search]
 other = "Catálogo TMDB com pesquisa e navegação paginada."
 [cinescope_feature_lists]
@@ -142,12 +152,30 @@ other = "# canal-geral"
 other = "CLIENTE ↔ API"
 [discord_description]
 other = "Aplicação inspirada em plataformas de comunidades, organizando conversas por servidores, canais e participantes."
+[discord_screenshot_alt]
+other = "Tela real do clone do Discord com servidores, canais e mensagens."
 [discord_feature_crud]
 other = "Operações para usuários, servidores, canais, cargos e mensagens."
 [discord_feature_model]
 other = "Modelo relacional para membros, cargos, canais e mensagens."
 [discord_feature_apps]
 other = "Cliente e API organizados em aplicações separadas."
+[visual_concept_aso360]
+other = "DESENVOLVIMENTO WEB · ASO360"
+[aso360_visual_kicker]
+other = "MEDICINA OCUPACIONAL"
+[aso360_visual_code]
+other = "WEB · SAÚDE"
+[aso360_description]
+other = "Site institucional para uma plataforma de medicina ocupacional, com interfaces em Next.js e React, formulários e integrações de e-mail."
+[aso360_screenshot_alt]
+other = "Tela inicial real do site institucional da ASO360."
+[aso360_feature_interfaces]
+other = "Interfaces e componentes desenvolvidos com Next.js e React."
+[aso360_feature_forms]
+other = "Formulários com Redux, React Hook Form e máscaras de entrada."
+[aso360_feature_integrations]
+other = "Envio de e-mails com Nodemailer e Resend; publicação na DigitalOcean."
 [visual_concept_tasks]
 other = "CONCEITO VISUAL · DESAFIO FULL STACK"
 [task_list]
@@ -168,6 +196,8 @@ other = "CONCLUÍDA"
 other = "TAREFAS + STATUS"
 [challenge_description]
 other = "Aplicação para organizar tarefas domésticas, responsáveis e andamento em um só lugar."
+[challenge_screenshot_alt]
+other = "Tela de acesso real do desafio Full Stack."
 [challenge_feature_auth]
 other = "Cadastro, login e operações para gerenciar tarefas."
 [challenge_feature_filters]
@@ -180,6 +210,8 @@ other = "CONCEITO VISUAL · QUICK FILLER"
 other = "REVISÃO"
 [quick_filler_description]
 other = "Aplicação web que transcreve cartões de ponto e holerites em PDF, permite revisar os dados e exportar planilhas."
+[quick_filler_screenshot_alt]
+other = "Tela real do Quick Filler para envio de documentos PDF."
 [quick_filler_feature_documents]
 other = "Envio e processamento de PDFs dos dois tipos de documento."
 [quick_filler_feature_ocr]
@@ -187,7 +219,7 @@ other = "OCR para documentos digitalizados e revisão de dados extraídos."
 [quick_filler_feature_export]
 other = "Tabela editável e exportação para XLSX, CSV ou JSON."
 [project_visual_note]
-other = "Os painéis são composições visuais decorativas, não capturas das aplicações. Capturas reais não estão versionadas nos repositórios."
+other = "Imagens são capturas reais das interfaces públicas dos projetos."
 [contact_eyebrow]
 other = "Próximo passo"
 [contact_banner_title]
@@ -195,7 +227,7 @@ other = "Tem uma ideia em mente?"
 [contact_banner_description]
 other = "Estou aberto a conversar sobre tecnologia, projetos e oportunidades."
 [footer_role]
-other = "Desenvolvedor de Software"
+other = "Desenvolvedor Full Stack"
 [footer_nav_label]
 other = "Navegação do rodapé"
 [footer_social_label]

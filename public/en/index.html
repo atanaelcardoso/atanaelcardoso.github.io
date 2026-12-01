@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080D18">
-    <meta name="description" content="Portfolio of Atanael Cardoso, a full stack and backend developer. JavaScript, TypeScript, Python, React, and Node.js projects, with contact links.">
+    <meta name="description" content="Portfolio of Atanael Cardoso, a Full Stack developer. Explore personal projects and professional experience building web applications with React, Next.js, TypeScript, and APIs.">
     <meta name="author" content="Atanael Cardoso">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="http://localhost:1313/en/">
@@ -12,16 +12,16 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Atanael Cardoso">
-    <meta property="og:title" content="Atanael Cardoso | Full Stack and Backend Developer">
-    <meta property="og:description" content="Portfolio and projects by Atanael Cardoso using JavaScript, TypeScript, Python, React, and Node.js. Explore projects and get in touch.">
+    <meta property="og:title" content="Atanael Cardoso | Full Stack Developer">
+    <meta property="og:description" content="Personal projects and professional experience by Atanael Cardoso in Full Stack web development with React, Next.js, TypeScript, and APIs.">
     <meta property="og:url" content="http://localhost:1313/en/">
     <meta property="og:image" content="http://localhost:1313/images/atanael.jpg">
     <meta property="og:image:alt" content="Atanael Cardoso">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Atanael Cardoso | Full Stack and Backend Developer">
-    <meta name="twitter:description" content="Portfolio and projects by Atanael Cardoso using JavaScript, TypeScript, Python, React, and Node.js. Explore projects and get in touch.">
+    <meta name="twitter:title" content="Atanael Cardoso | Full Stack Developer">
+    <meta name="twitter:description" content="Personal projects and professional experience by Atanael Cardoso in Full Stack web development with React, Next.js, TypeScript, and APIs.">
     <meta name="twitter:image" content="http://localhost:1313/images/atanael.jpg">
-    <title>Atanael Cardoso | Full Stack and Backend Developer</title><link rel="stylesheet" href="/css/style.min.1bbcfcb3d0e6949a0563ae24bf7f75fdb4aac1dafd9a1a8569279e1108692cb7.css"><script>
+    <title>Atanael Cardoso | Full Stack Developer</title><link rel="stylesheet" href="/css/style.min.8bcf53f2e7c8e13e97cdcbe2484258d021adc8fb84f6c1e3081009a9096b493a.css"><script>
     try {
         const savedTheme = localStorage.getItem("portfolio-theme");
         document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
@@ -46,6 +46,7 @@
                 <a href="/en/#inicio" data-section-link>Home</a>
                 <a href="/en/#sobre" data-section-link>About</a>
                 <a href="/en/#habilidades" data-section-link>Skills</a>
+                <a href="/en/#experiencia" data-section-link>Experience</a>
                 <a href="/en/#projetos" data-section-link>Projects</a>
                 <a href="/en/contact/" >Contact</a>
             </div>
@@ -108,12 +109,12 @@
 <main id="conteudo">
         <section class="hero-section page-container" id="inicio" aria-labelledby="hero-title">
             <div class="hero-copy" data-reveal>
-                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Junior Software Developer</p>
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Junior Full Stack Developer</p>
                 <h1 id="hero-title">Atanael <span>Cardoso</span></h1>
-                <p class="hero-role" aria-label="Junior Software Developer">
-                    <span class="typewriter-text" data-typewriter aria-hidden="true">Junior Software Developer</span>
+                <p class="hero-role" aria-label="Junior Full Stack Developer">
+                    <span class="typewriter-text" data-typewriter aria-hidden="true">Junior Full Stack Developer</span>
                     <span class="typewriter-caret" aria-hidden="true"></span>
-                    <span class="visually-hidden">Junior Software Developer</span>
+                    <span class="visually-hidden">Junior Full Stack Developer</span>
                     <span data-typing-phrase hidden>Interfaces, APIs, and automation</span>
                     <span data-typing-phrase hidden>From concept to code</span>
                 </p>
@@ -242,34 +243,53 @@
             </div>
         </section>
 
+        <section class="content-section projects-section experience-section" id="experiencia" aria-labelledby="experience-title">
+            <div class="page-container">
+                <div class="section-heading" data-reveal data-stagger-items>
+                    <p class="eyebrow">03 / Professional experience</p>
+                    <h2 id="experience-title">Professional experience</h2>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card project-card-featured" data-reveal>
+                        <div class="project-visual project-visual-aso360">
+                            <img class="project-screenshot" src="/images/projects/aso360.webp" alt="Real screenshot of the ASO360 institutional website homepage." loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-card-content" data-stagger-items>
+                            <div class="project-meta"><span>01</span><span>Professional experience</span></div>
+                            <h3>ASO360</h3>
+                            <p class="project-description">Institutional website for an occupational health platform, with interfaces built in Next.js and React, forms, and email integrations.</p>
+                            <ul class="project-highlights">
+                                <li>Interfaces and components built with Next.js and React.</li>
+                                <li>Forms using Redux, React Hook Form, and input masks.</li>
+                                <li>Email delivery with Nodemailer and Resend; deployment on DigitalOcean.</li>
+                            </ul>
+                            <ul class="project-tech" aria-label="Technologies used">
+                                <li>Next.js</li><li>React</li><li>Redux</li><li>React Hook Form</li><li>Nodemailer</li><li>Resend</li><li>DigitalOcean</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://aso360.com.br/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section class="content-section projects-section" id="projetos" aria-labelledby="projects-title">
             <div class="page-container">
                 <div class="section-heading section-heading-row" data-reveal data-stagger-items>
                     <div>
-                        <p class="eyebrow">03 / Selected projects</p>
+                        <p class="eyebrow">04 / Personal projects</p>
                         <h2 id="projects-title">Ideas turned into<br><span>code and learning.</span></h2>
                     </div>
-                    <p class="section-intro">Study projects and technical challenges focused on web development, APIs, and software organization.</p>
+                    <p class="section-intro">Personal study projects and technical challenges focused on web development, APIs, and software organization.</p>
                 </div>
 
                 <div class="project-grid" data-project-grid data-initial-count="3" data-batch-size="3">
                     <article class="project-card project-card-featured" data-reveal>
-                        <div class="project-visual project-visual-cinema" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">VISUAL CONCEPT · CINESCOPE</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>cinescope.app</b></div>
-                                        <div class="cinema-layout">
-                                            <span class="visual-kicker">MOVIES TO DISCOVER</span>
-                                            <strong>A story<br>for every moment.</strong>
-                                            <div class="cinema-posters"><i></i><i></i><i></i></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">TMDB API <span>↗</span></span>
+                        <div class="project-visual project-visual-cinema">
+                            <img class="project-screenshot" src="/images/projects/cinescope.webp" alt="Real screenshot of the CineScope catalog showing popular movies." loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>01</span><span>Web application</span></div>
@@ -291,22 +311,8 @@
                     </article>
 
                     <article class="project-card" data-reveal>
-                        <div class="project-visual project-visual-community" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">VISUAL CONCEPT · DISCORD CLONE</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>community.app</b></div>
-                                        <div class="community-layout">
-                                            <div class="community-rail"><i></i><i></i><i></i></div>
-                                            <div class="community-channels"><span>COMMUNITY</span><i></i><i></i><i></i><i></i></div>
-                                            <div class="community-chat"><span># general</span><i></i><i></i><b></b><i></i></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">CLIENT ↔ API</span>
+                        <div class="project-visual project-visual-community">
+                            <img class="project-screenshot" src="/images/projects/discord-clone.webp" alt="Real screenshot of the Discord clone with servers, channels, and messages." loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>02</span><span>Study project</span></div>
@@ -328,23 +334,8 @@
                     </article>
 
                     <article class="project-card" data-reveal>
-                        <div class="project-visual project-visual-tasks" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">VISUAL CONCEPT · FULL STACK CHALLENGE</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>tasks.app</b></div>
-                                        <div class="task-layout">
-                                            <span class="visual-kicker">MY TASKS</span>
-                                            <div><i></i><span>Organize the week</span><b>IN PROGRESS</b></div>
-                                            <div><i></i><span>Plan grocery shopping</span><b>UP NEXT</b></div>
-                                            <div><i></i><span>Review tasks</span><b>COMPLETED</b></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">TASKS &#43; STATUS</span>
+                        <div class="project-visual project-visual-tasks">
+                            <img class="project-screenshot" src="/images/projects/fullstack-challenge.webp" alt="Real screenshot of the Full Stack challenge sign-in page." loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>03</span><span>Technical challenge</span></div>
@@ -366,20 +357,8 @@
                     </article>
 
                     <article class="project-card" data-reveal>
-                        <div class="project-visual project-visual-documents" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">VISUAL CONCEPT · QUICK FILLER</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>quickfiller.app</b></div>
-                                        <div class="document-flow">
-                                            <span>PDF</span><i>→</i><span>REVIEW</span><i>→</i><span>XLSX</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">OCR · EXTRAÇÃO · EXPORTAÇÃO</span>
+                        <div class="project-visual project-visual-documents">
+                            <img class="project-screenshot" src="/images/projects/quick-filler.webp" alt="Real screenshot of the Quick Filler PDF document upload screen." loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>04</span><span>Technical challenge</span></div>
@@ -410,7 +389,7 @@
                         <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
                     </button>
                 </div>
-                <p class="project-visual-note">These panels are decorative visual compositions, not application screenshots. Real screenshots are not included in the repositories.</p>
+                <p class="project-visual-note">Images are real screenshots of the projects&#39; public interfaces.</p>
             </div>
         </section>
 
@@ -434,13 +413,14 @@
         <div class="footer-main" data-reveal data-stagger-items>
             <div class="footer-identity">
                 <a href="/en/" class="footer-name">Atanael Cardoso<span>.</span></a>
-                <p>Software Developer</p>
+                <p>Full Stack Developer</p>
             </div>
 
             <nav class="footer-nav" aria-label="Footer navigation">
                 <a href="/en/#inicio">Home</a>
                 <a href="/en/#sobre">About</a>
                 <a href="/en/#habilidades">Skills</a>
+                <a href="/en/#experiencia">Experience</a>
                 <a href="/en/#projetos">Projects</a>
                 <a href="/en/contact/">Contact</a>
             </nav>
@@ -452,13 +432,12 @@
                 <a href="https://www.linkedin.com/in/atanaelcardoso/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10H5.67v8h2.67v-8Zm-1.34-4a1.55 1.55 0 1 0 0 3.1A1.55 1.55 0 0 0 7 6Zm11.33 7.42c0-2.41-1.29-3.54-3.01-3.54a2.6 2.6 0 0 0-2.34 1.28V10h-2.66v8h2.66v-4.2c0-1.1.21-2.16 1.57-2.16 1.34 0 1.36 1.25 1.36 2.23V18h2.66v-4.58Z"/></svg>
                 </a>
-                <a href="mailto:atanaelcardoso3@gmail.com" aria-label="Email Atanael Cardoso">
+                <a href="/en/contact/" aria-label="Email Atanael Cardoso">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25V5.75Zm2 .4v.22l7 4.67 7-4.67v-.22a.75.75 0 0 0-.75-.75H5.75A.75.75 0 0 0 5 6.15Zm14 2.62-6.44 4.3a1 1 0 0 1-1.12 0L5 8.77v9.48c0 .41.34.75.75.75h12.5a.75.75 0 0 0 .75-.75V8.77Z"/></svg>
                 </a>
             </div>
         </div>
         <div class="footer-bottom">
-            <p class="footer-email"><a href="mailto:atanaelcardoso3@gmail.com">atanaelcardoso3@gmail.com</a></p>
             <p class="footer-copyright">© 2026 Atanael Cardoso. All rights reserved.</p>
         </div>
     </div>

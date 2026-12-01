@@ -20,7 +20,7 @@
     <meta name="twitter:title" content="Let&#39;s talk | Atanael Cardoso">
     <meta name="twitter:description" content="Contact Atanael Cardoso about your project or service.">
     <meta name="twitter:image" content="http://localhost:1313/images/atanael.jpg">
-    <title>Let&#39;s talk | Atanael Cardoso</title><link rel="stylesheet" href="/css/style.min.1bbcfcb3d0e6949a0563ae24bf7f75fdb4aac1dafd9a1a8569279e1108692cb7.css"><script>
+    <title>Let&#39;s talk | Atanael Cardoso</title><link rel="stylesheet" href="/css/style.min.8bcf53f2e7c8e13e97cdcbe2484258d021adc8fb84f6c1e3081009a9096b493a.css"><script>
     try {
         const savedTheme = localStorage.getItem("portfolio-theme");
         document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
@@ -44,6 +44,7 @@
                 <a href="/en/#inicio" data-section-link>Home</a>
                 <a href="/en/#sobre" data-section-link>About</a>
                 <a href="/en/#habilidades" data-section-link>Skills</a>
+                <a href="/en/#experiencia" data-section-link>Experience</a>
                 <a href="/en/#projetos" data-section-link>Projects</a>
                 <a href="/en/contact/" aria-current="page">Contact</a>
             </div>
@@ -144,13 +145,14 @@
         <div class="footer-main" data-reveal data-stagger-items>
             <div class="footer-identity">
                 <a href="/en/" class="footer-name">Atanael Cardoso<span>.</span></a>
-                <p>Software Developer</p>
+                <p>Full Stack Developer</p>
             </div>
 
             <nav class="footer-nav" aria-label="Footer navigation">
                 <a href="/en/#inicio">Home</a>
                 <a href="/en/#sobre">About</a>
                 <a href="/en/#habilidades">Skills</a>
+                <a href="/en/#experiencia">Experience</a>
                 <a href="/en/#projetos">Projects</a>
                 <a href="/en/contact/">Contact</a>
             </nav>
@@ -162,13 +164,12 @@
                 <a href="https://www.linkedin.com/in/atanaelcardoso/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10H5.67v8h2.67v-8Zm-1.34-4a1.55 1.55 0 1 0 0 3.1A1.55 1.55 0 0 0 7 6Zm11.33 7.42c0-2.41-1.29-3.54-3.01-3.54a2.6 2.6 0 0 0-2.34 1.28V10h-2.66v8h2.66v-4.2c0-1.1.21-2.16 1.57-2.16 1.34 0 1.36 1.25 1.36 2.23V18h2.66v-4.58Z"/></svg>
                 </a>
-                <a href="mailto:atanaelcardoso3@gmail.com" aria-label="Email Atanael Cardoso">
+                <a href="/en/contact/" aria-label="Email Atanael Cardoso">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25V5.75Zm2 .4v.22l7 4.67 7-4.67v-.22a.75.75 0 0 0-.75-.75H5.75A.75.75 0 0 0 5 6.15Zm14 2.62-6.44 4.3a1 1 0 0 1-1.12 0L5 8.77v9.48c0 .41.34.75.75.75h12.5a.75.75 0 0 0 .75-.75V8.77Z"/></svg>
                 </a>
             </div>
         </div>
         <div class="footer-bottom">
-            <p class="footer-email"><a href="mailto:atanaelcardoso3@gmail.com">atanaelcardoso3@gmail.com</a></p>
             <p class="footer-copyright">© 2026 Atanael Cardoso. All rights reserved.</p>
         </div>
     </div>
@@ -455,7 +456,7 @@
             submitButton.disabled = true;
 
             try {
-                const response = await fetch("https://formsubmit.co/ajax/atanaelcardoso3@gmail.com", {
+                const response = await fetch("https://formsubmit.co/ajax/contato@atanaelcardoso.com.br", {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json",
@@ -483,7 +484,7 @@
                 console.error(contactMessages.consoleError, error);
                 status.className = "contact-status is-error";
                 const reason = error instanceof Error ? error.message : contactMessages.unexpected;
-                status.textContent = `${contactMessages.failure}: ${reason} ${contactMessages.activationHint} atanaelcardoso3@gmail.com.`;
+                status.textContent = `${contactMessages.failure}: ${reason} ${contactMessages.activationHint} contato@atanaelcardoso.com.br.`;
             } finally {
                 submitButton.disabled = false;
             }

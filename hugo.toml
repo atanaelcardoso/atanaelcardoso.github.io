@@ -1,4 +1,4 @@
-baseURL = "https://atanaelcardoso.github.io/"
+baseURL = "https://atanaelcardoso.com.br/"
 enableRobotsTXT = true
 defaultContentLanguage = "pt"
 defaultContentLanguageInSubdir = false
@@ -6,11 +6,11 @@ defaultContentLanguageInSubdir = false
 [languages.pt]
 locale = "pt-BR"
 label = "Português"
-title = "Atanael Cardoso | Desenvolvedor de Software"
+title = "Atanael Cardoso | Desenvolvedor Full Stack"
 weight = 1
 
 [languages.en]
 locale = "en-US"
 label = "English"
-title = "Atanael Cardoso | Software Developer"
+title = "Atanael Cardoso | Full Stack Developer"
 weight = 2

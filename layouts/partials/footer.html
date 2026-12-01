@@ -15,6 +15,7 @@
                 <a href="{{ $homeURL }}#inicio">{{ i18n "nav_home" }}</a>
                 <a href="{{ $homeURL }}#sobre">{{ i18n "nav_about" }}</a>
                 <a href="{{ $homeURL }}#habilidades">{{ i18n "nav_skills" }}</a>
+                <a href="{{ $homeURL }}#experiencia">{{ i18n "nav_experience" }}</a>
                 <a href="{{ $homeURL }}#projetos">{{ i18n "nav_projects" }}</a>
                 <a href="{{ $contactURL }}">{{ i18n "nav_contact" }}</a>
             </nav>
@@ -26,13 +27,12 @@
                 <a href="https://www.linkedin.com/in/atanaelcardoso/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10H5.67v8h2.67v-8Zm-1.34-4a1.55 1.55 0 1 0 0 3.1A1.55 1.55 0 0 0 7 6Zm11.33 7.42c0-2.41-1.29-3.54-3.01-3.54a2.6 2.6 0 0 0-2.34 1.28V10h-2.66v8h2.66v-4.2c0-1.1.21-2.16 1.57-2.16 1.34 0 1.36 1.25 1.36 2.23V18h2.66v-4.58Z"/></svg>
                 </a>
-                <a href="mailto:atanaelcardoso3@gmail.com" aria-label="{{ i18n "email_link_label" }}">
+                <a href="{{ $contactURL }}" aria-label="{{ i18n "email_link_label" }}">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25V5.75Zm2 .4v.22l7 4.67 7-4.67v-.22a.75.75 0 0 0-.75-.75H5.75A.75.75 0 0 0 5 6.15Zm14 2.62-6.44 4.3a1 1 0 0 1-1.12 0L5 8.77v9.48c0 .41.34.75.75.75h12.5a.75.75 0 0 0 .75-.75V8.77Z"/></svg>
                 </a>
             </div>
         </div>
         <div class="footer-bottom">
-            <p class="footer-email"><a href="mailto:atanaelcardoso3@gmail.com">atanaelcardoso3@gmail.com</a></p>
             <p class="footer-copyright">© {{ now.Year }} Atanael Cardoso. {{ i18n "copyright" }}</p>
         </div>
     </div>

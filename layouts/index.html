@@ -168,6 +168,39 @@
             </div>
         </section>
 
+        <section class="content-section projects-section experience-section" id="experiencia" aria-labelledby="experience-title">
+            <div class="page-container">
+                <div class="section-heading" data-reveal data-stagger-items>
+                    <p class="eyebrow">{{ i18n "experience_eyebrow" }}</p>
+                    <h2 id="experience-title">{{ i18n "experience_title" }}</h2>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card project-card-featured" data-reveal>
+                        <div class="project-visual project-visual-aso360">
+                            <img class="project-screenshot" src="{{ "images/projects/aso360.webp" | relURL }}" alt="{{ i18n "aso360_screenshot_alt" }}" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-card-content" data-stagger-items>
+                            <div class="project-meta"><span>01</span><span>{{ i18n "project_type_professional" }}</span></div>
+                            <h3>ASO360</h3>
+                            <p class="project-description">{{ i18n "aso360_description" }}</p>
+                            <ul class="project-highlights">
+                                <li>{{ i18n "aso360_feature_interfaces" }}</li>
+                                <li>{{ i18n "aso360_feature_forms" }}</li>
+                                <li>{{ i18n "aso360_feature_integrations" }}</li>
+                            </ul>
+                            <ul class="project-tech" aria-label="{{ i18n "technologies_used" }}">
+                                <li>Next.js</li><li>React</li><li>Redux</li><li>React Hook Form</li><li>Nodemailer</li><li>Resend</li><li>DigitalOcean</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://aso360.com.br/" target="_blank" rel="noopener noreferrer">{{ i18n "demo" }} <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section class="content-section projects-section" id="projetos" aria-labelledby="projects-title">
             <div class="page-container">
                 <div class="section-heading section-heading-row" data-reveal data-stagger-items>
@@ -180,22 +213,8 @@
 
                 <div class="project-grid" data-project-grid data-initial-count="3" data-batch-size="3">
                     <article class="project-card project-card-featured" data-reveal>
-                        <div class="project-visual project-visual-cinema" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">{{ i18n "visual_concept_cinema" }}</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>cinescope.app</b></div>
-                                        <div class="cinema-layout">
-                                            <span class="visual-kicker">{{ i18n "cinema_kicker" }}</span>
-                                            <strong>{{ i18n "cinema_headline_first" }}<br>{{ i18n "cinema_headline_second" }}</strong>
-                                            <div class="cinema-posters"><i></i><i></i><i></i></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">TMDB API <span>↗</span></span>
+                        <div class="project-visual project-visual-cinema">
+                            <img class="project-screenshot" src="{{ "images/projects/cinescope.webp" | relURL }}" alt="{{ i18n "cinescope_screenshot_alt" }}" loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>01</span><span>{{ i18n "project_type_web" }}</span></div>
@@ -217,22 +236,8 @@
                     </article>
 
                     <article class="project-card" data-reveal>
-                        <div class="project-visual project-visual-community" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">{{ i18n "visual_concept_discord" }}</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>community.app</b></div>
-                                        <div class="community-layout">
-                                            <div class="community-rail"><i></i><i></i><i></i></div>
-                                            <div class="community-channels"><span>{{ i18n "community_label" }}</span><i></i><i></i><i></i><i></i></div>
-                                            <div class="community-chat"><span>{{ i18n "channel_general" }}</span><i></i><i></i><b></b><i></i></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">{{ i18n "client_api" }}</span>
+                        <div class="project-visual project-visual-community">
+                            <img class="project-screenshot" src="{{ "images/projects/discord-clone.webp" | relURL }}" alt="{{ i18n "discord_screenshot_alt" }}" loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>02</span><span>{{ i18n "project_type_study" }}</span></div>
@@ -254,23 +259,8 @@
                     </article>
 
                     <article class="project-card" data-reveal>
-                        <div class="project-visual project-visual-tasks" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">{{ i18n "visual_concept_tasks" }}</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>tasks.app</b></div>
-                                        <div class="task-layout">
-                                            <span class="visual-kicker">{{ i18n "task_list" }}</span>
-                                            <div><i></i><span>{{ i18n "task_week" }}</span><b>{{ i18n "task_in_progress" }}</b></div>
-                                            <div><i></i><span>{{ i18n "task_shopping" }}</span><b>{{ i18n "task_next" }}</b></div>
-                                            <div><i></i><span>{{ i18n "task_review" }}</span><b>{{ i18n "task_done" }}</b></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">{{ i18n "task_status" }}</span>
+                        <div class="project-visual project-visual-tasks">
+                            <img class="project-screenshot" src="{{ "images/projects/fullstack-challenge.webp" | relURL }}" alt="{{ i18n "challenge_screenshot_alt" }}" loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>03</span><span>{{ i18n "project_type_challenge" }}</span></div>
@@ -292,20 +282,8 @@
                     </article>
 
                     <article class="project-card" data-reveal>
-                        <div class="project-visual project-visual-documents" data-stagger-items aria-hidden="true">
-                            <span class="visual-label">{{ i18n "visual_concept_quick_filler" }}</span>
-                            <span class="visual-build-scan"></span>
-                            <div class="project-window">
-                                <div class="project-window-stage">
-                                    <div class="project-screen">
-                                        <div class="project-window-chrome"><span><i></i><i></i><i></i></span><b>quickfiller.app</b></div>
-                                        <div class="document-flow">
-                                            <span>PDF</span><i>→</i><span>{{ i18n "document_review" }}</span><i>→</i><span>XLSX</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="visual-code">OCR · EXTRAÇÃO · EXPORTAÇÃO</span>
+                        <div class="project-visual project-visual-documents">
+                            <img class="project-screenshot" src="{{ "images/projects/quick-filler.webp" | relURL }}" alt="{{ i18n "quick_filler_screenshot_alt" }}" loading="lazy" decoding="async">
                         </div>
                         <div class="project-card-content" data-stagger-items>
                             <div class="project-meta"><span>04</span><span>{{ i18n "project_type_challenge" }}</span></div>
