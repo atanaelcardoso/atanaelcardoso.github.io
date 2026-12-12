@@ -176,6 +176,16 @@ other = "Interfaces and components built with Next.js and React."
 other = "Forms using Redux, React Hook Form, and input masks."
 [aso360_feature_integrations]
 other = "Email delivery with Nodemailer and Resend; deployment on DigitalOcean."
+[medocupacional_screenshot_alt]
+other = "Real screenshot of the Medicina Ocupacional do Trabalho website homepage."
+[medocupacional_description]
+other = "Development of the institutional website with Astro and setup of the infrastructure for deployment on a DigitalOcean server."
+[medocupacional_feature_site]
+other = "Institutional website developed with Astro, JavaScript, HTML, and CSS."
+[medocupacional_feature_domain_proxy]
+other = "Domain and DNS setup with Registro.br and reverse proxy configuration with NGINX."
+[medocupacional_feature_deployment]
+other = "Process management and restarts with PM2; HTTPS with Certbot and deployment on DigitalOcean."
 [visual_concept_tasks]
 other = "VISUAL CONCEPT · FULL STACK CHALLENGE"
 [task_list]
