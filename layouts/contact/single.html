@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#080D18">
+    <meta name="theme-color" content="#ffffff">
     <meta name="description" content="{{ i18n "contact_meta_description" }}">
     <meta name="author" content="Atanael Cardoso">
     <link rel="canonical" href="{{ .Permalink }}">
@@ -22,13 +22,10 @@
     <meta name="twitter:image" content="{{ "images/atanael.jpg" | absURL }}">
     <title>{{ i18n "contact_page_title" }} | Atanael Cardoso</title>{{- $style := resources.Get "css/style.css" | minify | fingerprint -}}
     <link rel="stylesheet" href="{{ $style.RelPermalink }}">
-    {{- partial "theme-init.html" . -}}
 </head>
 <body>
     <a class="skip-link" href="#conteudo">{{ i18n "skip_to_content" }}</a>
     {{- partial "navbar.html" . -}}
-    {{- partial "motion-background.html" . -}}
-
     <main id="conteudo">
         <section class="content-section contact-section" aria-labelledby="contact-title">
             <div class="page-container contact-container" data-reveal data-stagger-items>

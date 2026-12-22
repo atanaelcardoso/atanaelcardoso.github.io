@@ -1,9 +1,9 @@
 [site_title]
-other = "Atanael Cardoso | Full Stack Developer"
+other = "Atanael Cardoso | Software Developer"
 [meta_description]
-other = "Portfolio of Atanael Cardoso, a Full Stack developer. Explore personal projects and professional experience building web applications with React, Next.js, TypeScript, and APIs."
+other = "Portfolio of Atanael Cardoso, a junior software developer. Explore web application projects and professional experience."
 [og_description]
-other = "Personal projects and professional experience by Atanael Cardoso in Full Stack web development with React, Next.js, TypeScript, and APIs."
+other = "Projects and professional experience by Atanael Cardoso in web development."
 [skip_to_content]
 other = "Skip to content"
 [nav_label]
@@ -20,6 +20,18 @@ other = "Experience"
 other = "Projects"
 [nav_contact]
 other = "Contact"
+[nav_resume]
+other = "Resume"
+[download_resume]
+other = "Download resume"
+[download_resume_pt]
+other = "Download Portuguese résumé (PDF)"
+[hero_greeting]
+other = "Hi, I'm Atanael Cardoso."
+[email]
+other = "Email"
+[location]
+other = "Natal, Rio Grande do Norte, Brazil"
 [email_link_label]
 other = "Email Atanael Cardoso"
 [menu_open]
@@ -33,7 +45,7 @@ other = "Switch to light mode"
 [theme_switch_to_dark]
 other = "Switch to dark mode"
 [hero_role]
-other = "Junior Full Stack Developer"
+other = "Junior Software Developer"
 [typing_phrase_one]
 other = "Interfaces, APIs, and automation"
 [typing_phrase_two]
@@ -41,33 +53,37 @@ other = "From concept to code"
 [scroll_progress]
 other = "Scroll progress"
 [hero_intro]
-other = "I turn ideas into digital solutions by building applications and automations focused on technology, organization, and problem-solving."
+other = "I build web applications and APIs, with practical experience in interfaces, system integration, and application deployment."
 [hero_projects]
-other = "View projects"
+other = "Explore my projects"
 [hero_contact]
 other = "Get in touch"
 [social_links]
 other = "Social links"
 [hero_status]
-other = "Building and learning"
+other = "Junior Software Developer"
 [scroll_hint]
 other = "Scroll to explore"
 [about_eyebrow]
 other = "01 / About me"
 [about_title_first]
-other = "Technology with curiosity,"
+other = "About me"
 [about_title_second]
-other = "method, and purpose."
+other = "practice, method, and learning."
+[about_title]
+other = "About me"
 [about_paragraph_one]
-other = "I am an <strong>Systems Analysis and Development student at Universidade Potiguar (UnP)</strong>, interested in building useful and well-organized software solutions."
+other = "I am a software developer and <strong>Systems Analysis and Development student at Universidade Potiguar (UnP)</strong>."
 [about_paragraph_two]
-other = "Through my projects, I have been practicing frontend and backend development, APIs, databases, and automation. I enjoy understanding the problem, exploring possibilities, and improving solutions with clarity."
+other = "I build web applications across the interface, API integrations, and databases. I also have practical experience with document automation and application deployment."
 [about_contact]
 other = "Let's talk"
 [education]
 other = "Education"
 [degree]
 other = "Systems Analysis and Development"
+[degree_period]
+other = "July 2025 — July 2027 (expected)"
 [interests]
 other = "Interests"
 [interests_description]
@@ -78,16 +94,20 @@ other = "02 / Skills"
 other = "Tools I use"
 [skills_title_second]
 other = "to bring ideas to life."
+[skills_title]
+other = "Technical skills"
 [skills_intro]
 other = "Technologies practiced through projects and study, organized by area."
 [frontend_description]
-other = "Web interfaces and application components."
+other = "Languages used in web applications and data processing."
 [backend_description]
 other = "Web applications, APIs, and service integration."
 [database]
 other = "Databases"
 [database_description]
 other = "Data persistence and relational modeling in projects."
+[frontend_framework_description]
+other = "Web interfaces and application components."
 [infrastructure]
 other = "Tools and infrastructure"
 [infrastructure_description]
@@ -96,14 +116,22 @@ other = "Development workflows, testing, and local environments."
 other = "AWS · local practice"
 [learning_note]
 other = "Currently learning: Java and Spring Boot."
+[languages]
+other = "Languages"
+[architecture]
+other = "Architecture and quality"
+[architecture_description]
+other = "Code organization and automated validation."
+[automated_tests]
+other = "Automated testing"
 [projects_eyebrow]
 other = "04 / Personal projects"
 [projects_title_first]
-other = "Ideas turned into"
+other = "Projects"
 [projects_title_second]
 other = "code and learning."
 [projects_intro]
-other = "Personal study projects and technical challenges focused on web development, APIs, and software organization."
+other = "Applications developed through personal projects and technical challenges."
 [experience_eyebrow]
 other = "03 / Professional experience"
 [experience_title]
@@ -128,8 +156,16 @@ other = "Study project"
 other = "Technical challenge"
 [project_type_professional]
 other = "Professional experience"
+[project_type_fullstack]
+other = "Full Stack application"
+[quick_filler_period]
+other = "August 2026 — October 2026"
+[quick_filler_contribution]
+other = "Contribution: React interface, API, PDF processing with OCR, and spreadsheet exports."
 [cinescope_description]
 other = "A Portuguese-language catalog for discovering movies, searching titles, and organizing favorites and watched movies."
+[cinescope_period]
+other = "October 2026 — November 2026"
 [cinescope_screenshot_alt]
 other = "Real screenshot of the CineScope catalog showing popular movies."
 [cinescope_feature_search]
@@ -138,6 +174,8 @@ other = "TMDB catalog with search and paginated browsing."
 other = "Favorites and watched lists saved in the browser."
 [cinescope_feature_localstack]
 other = "Local practice with S3, SNS, and Lambda using LocalStack."
+[cinescope_contribution]
+other = "Contribution: TMDB integration, search, browser-based lists, and local setup."
 [technologies_used]
 other = "Technologies used"
 [demo]
@@ -152,6 +190,8 @@ other = "# general"
 other = "CLIENT ↔ API"
 [discord_description]
 other = "An application inspired by community platforms, organizing conversations across servers, channels, and members."
+[discord_period]
+other = "April 2026 — November 2026"
 [discord_screenshot_alt]
 other = "Real screenshot of the Discord clone with servers, channels, and messages."
 [discord_feature_crud]
@@ -160,6 +200,8 @@ other = "Operations for users, servers, channels, roles, and messages."
 other = "Relational model for members, roles, channels, and messages."
 [discord_feature_apps]
 other = "Client and API organized as separate applications."
+[discord_contribution]
+other = "Contribution: data model, API, user and server operations, and React interface."
 [visual_concept_aso360]
 other = "WEB DEVELOPMENT · ASO360"
 [aso360_visual_kicker]
@@ -167,19 +209,31 @@ other = "OCCUPATIONAL HEALTH"
 [aso360_visual_code]
 other = "WEB · HEALTH"
 [aso360_description]
-other = "Institutional website for an occupational health platform, with interfaces built in Next.js and React, forms, and email integrations."
+other = "I participated in developing the ASO360 institutional website, which provides access to the occupational health management system used by a client."
+[aso360_role]
+other = "Web Developer"
+[aso360_period]
+other = "May 2025 — November 2026"
+[aso360_type]
+other = "Project developed with a senior developer"
 [aso360_screenshot_alt]
 other = "Real screenshot of the ASO360 institutional website homepage."
 [aso360_feature_interfaces]
 other = "Interfaces and components built with Next.js and React."
 [aso360_feature_forms]
-other = "Forms using Redux, React Hook Form, and input masks."
+other = "Forms using Redux, React Hook Form, and React Input Mask."
 [aso360_feature_integrations]
 other = "Email delivery with Nodemailer and Resend; deployment on DigitalOcean."
 [medocupacional_screenshot_alt]
 other = "Real screenshot of the Medicina Ocupacional do Trabalho website homepage."
 [medocupacional_description]
-other = "Development of the institutional website with Astro and setup of the infrastructure for deployment on a DigitalOcean server."
+other = "I developed and delivered the institutional website for an occupational health company."
+[medocupacional_role]
+other = "Web Development and Infrastructure"
+[medocupacional_period]
+other = "November 2026 — December 2026"
+[medocupacional_type]
+other = "Freelance project"
 [medocupacional_feature_site]
 other = "Institutional website developed with Astro, JavaScript, HTML, and CSS."
 [medocupacional_feature_domain_proxy]
@@ -206,6 +260,10 @@ other = "COMPLETED"
 other = "TASKS + STATUS"
 [challenge_description]
 other = "An application to organize household tasks, assignments, and progress in one place."
+[challenge_period]
+other = "August 2026 — November 2026"
+[challenge_contribution]
+other = "Contribution: authentication, React interface, filters, and API integration."
 [challenge_screenshot_alt]
 other = "Real screenshot of the Full Stack challenge sign-in page."
 [challenge_feature_auth]
@@ -219,7 +277,7 @@ other = "VISUAL CONCEPT · QUICK FILLER"
 [document_review]
 other = "REVIEW"
 [quick_filler_description]
-other = "A web app that transcribes time cards and payslips from PDFs, lets users review the data, and exports spreadsheets."
+other = "A Full Stack web application that transcribes time cards and payslips from PDFs with OCR, lets users review extracted data, and exports spreadsheets."
 [quick_filler_screenshot_alt]
 other = "Real screenshot of the Quick Filler PDF document upload screen."
 [quick_filler_feature_documents]
@@ -233,11 +291,11 @@ other = "Images are real screenshots of the projects' public interfaces."
 [contact_eyebrow]
 other = "What's next"
 [contact_banner_title]
-other = "Have an idea in mind?"
+other = "Let's talk?"
 [contact_banner_description]
-other = "I'm open to conversations about technology, projects, and opportunities."
+other = "I am available for software development opportunities and web projects."
 [footer_role]
-other = "Full Stack Developer"
+other = "Software Developer"
 [footer_nav_label]
 other = "Footer navigation"
 [footer_social_label]
