@@ -265,4 +265,44 @@
     {{- partial "footer.html" . -}}
     {{- partial "navigation-script.html" . -}}
 </body>
+ <script>
+    const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
+
+    if (!isTouchDevice) {
+      const tiltTargets = document.querySelectorAll(
+        '.portrait-frame, #experiencia img, #projetos img, .project-card img, .experience-card img'
+      );
+
+      tiltTargets.forEach((el) => {
+        // Garante perspectiva no elemento pai para o 3D funcionar em qualquer card
+        if (el.parentElement) {
+          el.parentElement.style.perspective = '1000px';
+        }
+
+        // Inclinação mais sutil (4 graus) em prints largos e 7 graus na foto de perfil
+        const isPortrait = el.classList.contains('portrait-frame');
+        const maxTilt = isPortrait ? 7 : 4;
+
+        el.addEventListener('mousemove', (e) => {
+          const rect = el.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateX = ((y - centerY) / centerY) * -maxTilt;
+          const rotateY = ((x - centerX) / centerX) * maxTilt;
+
+          el.style.transition = 'transform 0.08s ease-out';
+          el.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+        });
+
+        el.addEventListener('mouseleave', () => {
+          el.style.transition = 'transform 0.45s cubic-bezier(0.23, 1, 0.32, 1)';
+          el.style.transform = 'rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+        });
+      });
+    }
+  </script>
 </html>

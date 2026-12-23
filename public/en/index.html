@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="en-US">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=34465&amp;path=livereload" data-no-instant defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ffffff">
     <meta name="description" content="Portfolio of Atanael Cardoso, a junior software developer. Explore web application projects and professional experience.">
     <meta name="author" content="Atanael Cardoso">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="http://localhost:1313/en/">
+    <link rel="canonical" href="http://localhost:34465/en/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Atanael Cardoso">
     <meta property="og:title" content="Atanael Cardoso | Software Developer">
     <meta property="og:description" content="Projects and professional experience by Atanael Cardoso in web development.">
-    <meta property="og:url" content="http://localhost:1313/en/">
-    <meta property="og:image" content="http://localhost:1313/images/atanael.jpg">
+    <meta property="og:url" content="http://localhost:34465/en/">
+    <meta property="og:image" content="http://localhost:34465/images/atanael.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <title>Atanael Cardoso | Software Developer</title><link rel="stylesheet" href="/css/style.min.fb8bb6c26646391dc6fe808a143a2f01f99cb3f7f779181848475b06a13a111b.css">
+    <title>Atanael Cardoso | Software Developer</title><link rel="stylesheet" href="/css/style.min.e2f54a871e88a7a7ef0b29be8db7203cf94fbea62ce642b105e15852716dac12.css">
 	<meta name="generator" content="Hugo 0.172.4">
 </head>
 <body>
@@ -355,4 +355,44 @@
     }
 </script>
 </body>
+ <script>
+    const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
+
+    if (!isTouchDevice) {
+      const tiltTargets = document.querySelectorAll(
+        '.portrait-frame, #experiencia img, #projetos img, .project-card img, .experience-card img'
+      );
+
+      tiltTargets.forEach((el) => {
+        
+        if (el.parentElement) {
+          el.parentElement.style.perspective = '1000px';
+        }
+
+        
+        const isPortrait = el.classList.contains('portrait-frame');
+        const maxTilt = isPortrait ? 7 : 4;
+
+        el.addEventListener('mousemove', (e) => {
+          const rect = el.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateX = ((y - centerY) / centerY) * -maxTilt;
+          const rotateY = ((x - centerX) / centerX) * maxTilt;
+
+          el.style.transition = 'transform 0.08s ease-out';
+          el.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+        });
+
+        el.addEventListener('mouseleave', () => {
+          el.style.transition = 'transform 0.45s cubic-bezier(0.23, 1, 0.32, 1)';
+          el.style.transform = 'rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+        });
+      });
+    }
+  </script>
 </html>
